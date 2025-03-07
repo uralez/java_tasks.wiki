@@ -183,6 +183,6 @@ public class Threadexample3SortArray {
     }
 }
 ----
-Мы инициализируем массив из 400 элементов случайными числами. Затем мы делим его на 4 сегмента. Каждый сегмент мы упорядочиваем в отдельном потоке системной функцией Arrays.sort(), дожидаемся окончания работы всех потоков после чего рекурсивно делаем слияние частично упорядоченных подмассивов за линейное время с помощью другой системной нативной функции System.arrayCopy().
+Мы инициализируем массив из 400 элементов случайными числами. Затем мы делим его на 4 сегмента. Каждый сегмент мы упорядочиваем в отдельном потоке системной функцией Arrays.sort(), дожидаемся окончания работы всех потоков после чего рекурсивно делаем слияние частично упорядоченных подмассивов за линейное время*log n с помощью другой системной нативной функции System.arrayCopy().
 
-We initialize an array of 400 elements with random values. Then we divide it into 4 segments. We sort each segment in a separate thread using the system function Arrays.sort(), wait for all threads to finish and then recursively merge the partially sorted subarrays in linear time using another system native functon System.arrayCopy().
+We initialize an array of 400 elements with random values. Then we divide it into 4 segments. We sort each segment in a separate thread using the system function Arrays.sort(), wait for all threads to finish and then recursively merge the partially sorted subarrays in linear time*log n using another system native functon System.arrayCopy().
