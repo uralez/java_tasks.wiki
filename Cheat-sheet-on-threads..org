@@ -21,4 +21,10 @@ The examples are taken from https://lnkd.in/dSxMdWbu
     private static int MAX_NUMBER = 20;
     // object by which the threads will be synchronized
     private static Object lock = new Object();
+
+#+BEGIN_QUOTE and 
+лотам аломптукц 
+    if(aaa){
+    }
+#+END_QUOTE. 
 `
