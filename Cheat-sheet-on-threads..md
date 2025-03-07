@@ -84,14 +84,12 @@ public class ThreadExample2EvenOdd {
 }
 ----
 
+### 3. Write a Java program that sorts an array of integers using multiple threads.
 .Threadexample3SortArray.java
 [source,java]
 ----
 import java.util.Arrays;
 
-/*
-3. Write a Java program that sorts an array of integers using multiple threads.
- */
 public class Threadexample3SortArray {
     private static final int ARRAY_SIZE = 400;
     private static final int NUM_THREADS = 4;
