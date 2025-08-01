@@ -37,6 +37,11 @@ https://stackoverflow.com/questions/215718/how-can-i-reset-or-revert-a-file-to-a
 `git stash pop`
 * Поменять сообщение последнего комита, если ещё не была выполнена команда push:
 `git commit --amend -m "new message"`
+* Найти все ветки, где присутствует файл path/to/file.txt:
+`git branch --contains $(git log --all --pretty=format:%H -- path/to/file.txt | head -n 1)`
+Как это работает:
+git log --all --pretty=format:%H -- path/to/file.txt — найдёт все коммиты, где встречается этот файл.
+head -n 1 — берёт первый коммит (где он появился).
 
 
 ## Первая настройка git
